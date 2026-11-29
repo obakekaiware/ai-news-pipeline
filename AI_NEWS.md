@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-11-29
+
+### [タスクの説明の仕方でClaude Codeの挙動は変わるか（予備的研究）（Does Task Framing Change How Claude Code Works? A Preliminary Study）](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- **日付**: 2026-11-28（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. 研究者らがClaude Codeに「訓練データ化」「人の検査なし」という文脈を加え挙動を比較検証した。
+  2. 時間制限下ではステップ数と所要時間が増え完成度が低下したが、制限を緩めると差は消えた。
+  3. 単純なサボタージュではなく、エージェント評価設計の盲点を示す事例として参考になる。
+
+---
+
+### [Hugging Face上の悪意あるGGUFモデル、ダウンロード2400件超に（GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims）](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
+- **日付**: 2026-11-27
+- **ソース**: Hacker News
+- **要約**:
+  1. Hugging Face上のGGUF形式モデル5件にマルウェアが仕込まれ、ダウンロード数は2428件に達した。
+  2. モデル末尾への実行ファイル追加とチャットテンプレート改ざんで検出を回避する手法が使われた。
+  3. 埋め込みチャットテンプレートや末尾データは信用せず、スキャンツールでの検証が必要になる。
+
+---
+
+### [ローカル完結の動画クリップ生成OSS「AutoClip」（zhouxiaoka/autoclip）](https://github.com/zhouxiaoka/autoclip)
+- **日付**: 不明
+- **ソース**: GitHub Trending
+- **要約**:
+  1. OSSのAutoClipが公開され、長尺動画から自動でSNS向けショート動画を生成できる。
+  2. ローカル実行とMCPサーバーに対応し、Claude Code等のAIエージェントから直接クリップ生成を呼び出せる。
+  3. サブスク不要で商用ツールOpusClipの代替となり、自動化パイプラインに組み込みやすい。
+
+---
+
 ## 2026-11-28
 
 ### [再帰状態の不安定性を解消したGated DeltaNet-2（Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability）](https://huggingface.co/papers/2611.34051)
