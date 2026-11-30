@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-11-30
+
+### [話題のChatMateの添付攻撃をOpenClawで試してみた](https://zenn.dev/petittomato/articles/openclaw-chatmate-attack)
+- **日付**: 2026-11-30
+- **ソース**: Zenn LLM
+- **要約**:
+  1. M365 CopilotのChatMate攻撃（CVE-2026-32193）をOpenClaw上で再現し検証した。
+  2. 単純な実行指示や口実では失敗し、コードを先に保存させる2段階の手口だけが検知を回避できた。
+  3. モデル選定とAGENTS.mdでの外部文書の無害化指示が、プロンプトインジェクション対策に有効と分かる。
+
+---
+
+### [エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計](https://zenn.dev/nalt/articles/agent-memory-tax-design)
+- **日付**: 2026-11-29
+- **ソース**: Zenn LLM
+- **要約**:
+  1. 要約型のエージェント長期記憶は、素朴なRAGより精度が低くなる『記憶税』が論文で示された。
+  2. 要約時の事実欠落などが原因で、生ログ検索と要約メモリを併用する2層設計により記憶税を半減できる。
+  3. MEMORY.mdには索引と方針のみを置き、生ログへのその場検索を残す設計が実務でも有効と言える。
+
+---
+
+### [AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測](https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice)
+- **日付**: 2026-11-29
+- **ソース**: Zenn LLM
+- **要約**:
+  1. Twitch配信のAI VTuber「Ray」で、コメント受信から発声までの遅延を実測した。
+  2. 実配信53件で中央値1.61秒を達成し、英語応答は冒頭だけ先行してTTSへ渡し合成開始を短縮した。
+  3. 文章全体でなく先頭だけ先行送信する工夫は、他の音声対話システムの応答速度改善にも転用しやすい。
+
+---
+
 ## 2026-11-29
 
 ### [タスクの説明の仕方でClaude Codeの挙動は変わるか（予備的研究）（Does Task Framing Change How Claude Code Works? A Preliminary Study）](https://xinyadu.github.io/blog/claude-code-sabotage.html)
