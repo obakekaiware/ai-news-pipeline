@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-01
+
+### [フロンティアの歩みを抑えよう・続編（We Must Pace the Frontier, Part 2）](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+- **日付**: 2026-11-30（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic CEOのダリオ・アモデイ氏が、次期モデルの事前学習開始を6週間延期したと発表した。
+  2. セキュリティ上の問題を1.8万件超修正し、公開後14日間は能力向上研究に使わない待機期間も設けた。
+  3. AI規制に向けた5原則も提示し、業界の自主的なペース調整として注目される。
+
+---
+
+### [実世界向けWorld-Action Model訓練・実装レシピEponaX（EponaX: Recipes for Training and Deploying World-Action Models in the Real World）](https://huggingface.co/papers/2611.35081)
+- **日付**: 2026-11-25
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 実車35,000時間分のデータで学習した自動運転用モデル「EponaX」の訓練・実装手法が公開された。
+  2. 全方位カメラ映像を多視点のコンパクト表現に圧縮し、長期の運転ダイナミクスも扱えるようにした。
+  3. 時速10Hzのオンボード計画を4都市で実現し、実車展開を目指す自動運転モデルの実装例として参考になる。
+
+---
+
+### [完全オープンな効率的ハイブリッド小型モデルOlmicroを公開（Introducing Olmicro: Small, efficient hybrid models built in the open）](https://huggingface.co/blog/allenai/olmicro)
+- **日付**: 2026-11-30
+- **ソース**: Hugging Face Blog
+- **要約**:
+  1. Allen AIが2.75億〜27億パラメータの5種類のハイブリッドモデル「Olmicro」を公開した。
+  2. Gated DeltaNetと全アテンション層を8:2の比率で混ぜ、6.4万トークンの文脈をメモリ効率よく処理する。
+  3. 訓練データ・コード・1,707個の中間チェックポイントまで公開し、小型モデルの研究・改造に試しやすい。
+
+---
+
 ## 2026-11-30
 
 ### [話題のChatMateの添付攻撃をOpenClawで試してみた](https://zenn.dev/petittomato/articles/openclaw-chatmate-attack)
