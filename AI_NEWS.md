@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-02
+
+### [Amazonが高速・低コストなオープンウェイトモデル「Ergo」を発表（Amazon Ergo: A fast, cost-effective open-weights model）](https://www.aboutamazon.com/amazon-ergo)
+- **日付**: 2026-12-01
+- **ソース**: Hacker News
+- **要約**:
+  1. Amazonが初のオープンウェイトモデル「Ergo」を発表した。
+  2. コーディング評価DeepSWEでオープンウェイト首位、Kimi K3.1 Proより50%高速・10%低コストで動作する。
+  3. 自社ハードウェアで実行・カスタマイズ可能なコーディング特化モデルとして試す価値がある。
+
+---
+
+### [AI2がオフライン検索環境で訓練した深層研究エージェント「DR Tulu 2」を公開（Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments）](https://huggingface.co/blog/allenai/dr-tulu2)
+- **日付**: 2026-12-01
+- **ソース**: Hugging Face Blog
+- **要約**:
+  1. Allen Institute for AIが、4Bパラメータの深層研究エージェント「DR Tulu 2」を公開した。
+  2. 事前収集した文書によるオフライン検索環境で訓練し、検索コストを4,548ドルから17.52ドルへ削減した。
+  3. モデル・訓練基盤・シミュレーション環境を全て公開しており、低コストな訓練手法の再現に役立つ。
+
+---
+
+### [Google DeepMindが細胞の治療反応を予測する基盤モデル「CellGemma」を発表（CellGemma: Predicting cell responses to help accelerate cancer research）](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)
+- **日付**: 2026-12-01
+- **ソース**: Google DeepMind Blog
+- **要約**:
+  1. Google DeepMindが、細胞の治療反応を予測する基盤モデル「CellGemma」を発表した。
+  2. 5.6億以上の細胞状態で学習し遺伝子ごとに専用トークンを割り当て、前モデルの6分の1のサイズで性能を向上させた。
+  3. Apache 2.0でHugging FaceやColabから試用可能で、がん研究への応用が期待される。
+
+---
+
 ## 2026-12-01
 
 ### [フロンティアの歩みを抑えよう・続編（We Must Pace the Frontier, Part 2）](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
