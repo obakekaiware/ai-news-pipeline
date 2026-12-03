@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-03
+
+### [細かい制御を排したエージェントハーネスFreehand（Freehand: The Bitter Lesson Comes to Agent Harnesses）](https://huggingface.co/papers/2612.02442)
+- **日付**: 2026-12-01
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 研究チームが、プロンプトやツール構成を事前に固定しない汎用エージェントハーネスFreehandを提案した。
+  2. モデルにシェルと記憶、実行予算だけを与え、タスクの進め方を一切事前指定しない設計が特徴。
+  3. Claude CodeやCodexなど既存ハーネスより低コスト・高速・高精度と報告され、ハーネス設計の参考になる。
+
+---
+
+### [Amazon Bedrock向けClaude Managed Agents（Claude Managed Agents for Amazon Bedrock）](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
+- **日付**: 2026-12-02
+- **ソース**: Anthropic
+- **要約**:
+  1. Anthropicが、Amazon Bedrock上で動くClaude Managed Agentsのパブリックプレビューを開始した。
+  2. AgentCore RuntimeとGatewayでS3やMCPツールと連携し、IAM・暗号化・CloudTrailでガバナンスを確保する。
+  3. 追加料金なしで使え、早期採用企業はモデルコストを41%削減したと報告しており実務での試用価値が高い。
+
+---
+
+### [動画生成モデルを生成的レンダラーとして捉える視点（Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond）](https://huggingface.co/papers/2612.02428)
+- **日付**: 2026-12-01
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 論文が、動画生成モデルを「仕様ラダー」の観点から整理したサーベイを発表した。
+  2. テキストプロンプトから外部構築構造まで4階層に分け、72の既存システムを比較分析している。
+  3. シーン構築とレンダリングを分離する流れを示し、動画生成パイプライン設計の視点として参考になる。
+
+---
+
 ## 2026-12-02
 
 ### [Amazonが高速・低コストなオープンウェイトモデル「Ergo」を発表（Amazon Ergo: A fast, cost-effective open-weights model）](https://www.aboutamazon.com/amazon-ergo)
