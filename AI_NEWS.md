@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-04
+
+### [脳内の言葉をQwenに転写する実験（Transferring Human Thoughts into Qwen）](https://ruxytrace.com/research/thought-transfer/)
+- **日付**: 2026-12-03
+- **ソース**: Hacker News
+- **要約**:
+  1. RuxyTraceが麻痺患者の脳内発話記録を小型アダプターでQwen2.5-7Bの中間層に注入し文章を復元した。
+  2. 128電極の信号を40個のベクトルに変換し28層中18層目へ注入、CoTありは意味当て62/100、無しは25/100でランダム同等に低下した。
+  3. 深い層への注入はCoTで一度テキスト化しないと後段だけでは読み解けないという知見で、コードと重みも公開されており再現しやすい。
+
+---
+
+### [Mistralが衝突物理基盤モデル「Crashtral」を発表（Mistral Crash Dynamics, aka Crashtral）](https://mistral.ai/news/mistral-crash-dynamics/)
+- **日付**: 2026-12-03（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Mistralが8車種・4万件のFEA衝突シミュレーションで学習した物理基盤モデル「Crashtral」（最大1.5B）を発表した。
+  2. 独自構造「Armadillo」は、データとモデルサイズを増やすほど精度が上がり車種間でも汎化するLLM的スケーリング則を示した。
+  3. 未知車種への適応に必要なシミュレーション数が半分以下になるなど実務的効果があり、2027年1月の重み公開後に試す価値が高い。
+
+---
+
+### [EmbodiVerse：未知の身体性に対応する物理知能ベンチマーク（EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments）](https://huggingface.co/papers/2612.04362)
+- **日付**: 2026-12-02
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 55機関の共同チームが143種類の身体・1000タスクを含む物理知能ベンチマーク「EmbodiVerse」を発表した。
+  2. 実世界シナリオをreal-to-simパイプラインで再現し、設定欠落やセンサー・アクチュエータ故障など実運用時の乱れへの適応も評価する。
+  3. 最先端モデルは身体性の認識や識別はできるが接触制御や動的安定化の確実な実行には課題が残ると判明し、汎化性能の指標として参考になる。
+
+---
+
 ## 2026-12-03
 
 ### [細かい制御を排したエージェントハーネスFreehand（Freehand: The Bitter Lesson Comes to Agent Harnesses）](https://huggingface.co/papers/2612.02442)
