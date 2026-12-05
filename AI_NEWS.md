@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-05
+
+### [Qwenが新型MoEモデル「Qwen4-35B-A3B」を公開（Qwen4-35B-A3B）](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **日付**: 2026-12-04（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. AlibabaのQwenチームがMoE構成の新モデル「Qwen4-35B-A3B」をApache2.0ライセンスで公開した。
+  2. 線形注意とスパース注意を組み合わせ、総35Bパラメータ中3Bのみを活性化し100万トークンのコンテキストに対応する。
+  3. vLLMやSGLangなど主要推論基盤に対応しており、省メモリな長文脈推論を試す価値がある。
+
+---
+
+### [Anthropicが能力測定によるAIペーシング手法を提示（Measuring model capabilities for pacing the frontier）](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+- **日付**: 2026-12-04
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropicの共同創業者兼チーフサイエンティストJared Kaplanが、OpenAIのペーシング提案に学習曲線データで応答した。
+  2. 損失はRL由来の能力向上を反映せず操作されやすいとして、単一指標でなく複数指標の併用を提言した。
+  3. 評価設計やモデルのペーシング議論を追う際、損失だけに頼らない評価軸を検討する参考になる。
+
+---
+
+### [エッジ向け小型ロボットAIモデル「Ash」を公開（Ash: a leading Physical AI model built for the edge）](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+- **日付**: 2026-12-04
+- **ソース**: Hugging Face Blog
+- **要約**:
+  1. Multiverse Computingがロボット基盤モデルπ0.5を圧縮した小型モデル「Ash」を公開した。
+  2. 独自技術CompactifAIで分析・圧縮・再学習を行い、パラメータを約58〜60%削減してエッジ実機でも動作可能にした。
+  3. Jetson Orin Nano Super等への実装を想定しており、年間売上2000万ドル以下なら商用利用も無料で試せる。
+
+---
+
 ## 2026-12-04
 
 ### [脳内の言葉をQwenに転写する実験（Transferring Human Thoughts into Qwen）](https://ruxytrace.com/research/thought-transfer/)
