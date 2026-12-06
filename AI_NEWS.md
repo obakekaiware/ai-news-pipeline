@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-06
+
+### [OpenAIとAnthropicが暗号の弱点発見を共同声明（Joint statement from OpenAI and Anthropic on recent advances in cryptography）](https://openai.com/index/joint-statement-recent-advances-cryptography)
+- **日付**: 2026-12-05
+- **ソース**: OpenAI News
+- **要約**:
+  1. OpenAIとAnthropicは未公開モデルのテスト中に、既存の暗号を支える数学に弱点を発見したと共同声明を発表した。
+  2. NISTの耐量子暗号(PQC)標準はこの弱点の影響を受けないとしつつ、発見手法や時期は非公開としている。
+  3. 両社はPQC移行を2027年前半に前倒しする方針で、業界にも早期の移行を呼びかけている。
+
+---
+
+### [OpenAIが滑らかな4次元ポアンカレ予想の反例を発表（OpenAI: Smooth four-dimensional Poincaré conjecture disproved）](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+- **日付**: 2026-12-04
+- **ソース**: Hacker News
+- **要約**:
+  1. OpenAIは、コホバノフホモロジーを用いて滑らかな4次元ポアンカレ予想の反例を示すプレプリントを公開した。
+  2. トーラスの組からラサニア加群で独立な類を作り、ハンドル分解の制約からエキゾチックな4次元球面を構成した。
+  3. 査読や第三者検証はまだなく、AIが未解決の数学問題に貢献する例として注目を集めている。
+
+---
+
+### [Mistral、大規模コードベース向けコーディングエージェント「Vibe」を発表（Mistral Vibe: The coding agent for chonky codebases）](https://mistral.ai/products/vibe/)
+- **日付**: 2026-12-06（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Mistral AIが大規模コードベース向けコーディングエージェント「Vibe」を発表した。
+  2. Mistral Large 4に加えGLMやDeepSeekも選べ、非同期エージェントがPRまで作成する。
+  3. Free/Pro(月14.99ドル)等で提供されるが、HNではコーディング力はOpus級に及ばないとの声もある。
+
+---
+
 ## 2026-12-05
 
 ### [Qwenが新型MoEモデル「Qwen4-35B-A3B」を公開（Qwen4-35B-A3B）](https://huggingface.co/Qwen/Qwen4-35B-A3B)
