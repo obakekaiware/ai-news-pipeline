@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-08
+
+### [MiniMaxが長文脈向け疎注意機構「MSA2」を発表（MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale）](https://huggingface.co/papers/2612.07395)
+- **日付**: 2026-12-04
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. MiniMaxが長文脈処理向けのハードウェア効率的な疎注意機構「MSA2」を発表した。
+  2. 共有KV付きMQAと低精度スコアリング、2層先読みでデコード中のKVキャッシュを完全オフロードする。
+  3. KVキャッシュを4分の1に削減し、デコードでスパース注意が最大8倍高速化、長文脈推論の効率化に効く。
+
+---
+
+### [Cohereがオープンウェイト音声認識モデル「Transcribe 2」を公開（Cohere Transcribe 2: Open-Weight Speech Recognition）](https://cohere.com/blog/transcribe-2)
+- **日付**: 2026-12-07
+- **ソース**: Hacker News
+- **要約**:
+  1. Cohereがオープンウェイトの音声認識モデル「Transcribe 2」と軽量版Nanoを公開した。
+  2. RoPEやRMSNorm等を採用したFastConformer系構成で、単語単位のタイムスタンプも自動生成する。
+  3. 英語WERは4.39%、14言語対応でApache2.0ライセンス、商用含め手早く試せる音声認識モデルだ。
+
+---
+
+### [テキスト/画像から3D生成を統一するオープンモデル「BLIP-3D」（BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation）](https://huggingface.co/papers/2612.04855)
+- **日付**: 2026-12-03
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 研究チームがテキスト・画像・マルチビューから3Dを生成する統一モデル「BLIP-3D」を公開した。
+  2. 密な視覚特徴とビジョン言語表現を組み合わせて同一の3D生成器を条件付けし、形状と質感を両立させる。
+  3. テキストから3D生成は67%の比較で選好され、学習レシピとデータも公開済みで再現・試用しやすい。
+
+---
+
 ## 2026-12-06
 
 ### [OpenAIとAnthropicが暗号の弱点発見を共同声明（Joint statement from OpenAI and Anthropic on recent advances in cryptography）](https://openai.com/index/joint-statement-recent-advances-cryptography)
