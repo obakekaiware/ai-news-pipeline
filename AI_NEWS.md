@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-09
+
+### [Google検索に新画像生成モデル「Nano Banana 3」搭載（Create and edit images in Search with Nano Banana 3, our best image model yet.）](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
+- **日付**: 2026-12-08
+- **ソース**: Google AI Blog
+- **要約**:
+  1. Googleが画像生成・編集モデル「Nano Banana 3」を検索機能に統合し12月8日から展開。
+  2. 指示追従・キャラクター一貫性・実世界知識が向上し、透明背景出力にも対応した。
+  3. ログイン済みなら誰でもSearchやAI Modeから無料で試せ、画像編集UXの参考になる。
+
+---
+
+### [リアルタイム対話・編集・コード駆動ゲームに対応する動画モデル「Vidu S3」（Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming）](https://huggingface.co/papers/2612.05429)
+- **日付**: 2026-12-03
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 研究者らがリアルタイム動画モデル「Vidu S3」を発表し、重みとコードを公開した。
+  2. 大規模MoEバックボーンでコンシューマGPU上で1080p動画をリアルタイムに生成する。
+  3. キャラクター対話・動画編集・コード駆動ゲーム生成に試せ、重みはHugging Faceで入手可能。
+
+---
+
+### [GitHubの新機能「Copilot Fusion」がコーディングエージェント指標で1位に（Copilot Fusion: #1 Among Coding Agents at One-Third the Cost）](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- **日付**: 2026-12-07
+- **ソース**: Hacker News
+- **要約**:
+  1. GitHubが複数モデルを動的に組み合わせる新機能「Copilot Fusion」を全Copilotプランに提供開始。
+  2. ターン毎に単独・カスケード・批評の3方式を選び、必要なら強いモデルへ処理を委譲する。
+  3. Artificial Analysis指標で17エージェント中1位、コストはOpus 5.5の約3分の1と報告された。
+
+---
+
 ## 2026-12-08
 
 ### [MiniMaxが長文脈向け疎注意機構「MSA2」を発表（MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale）](https://huggingface.co/papers/2612.07395)
