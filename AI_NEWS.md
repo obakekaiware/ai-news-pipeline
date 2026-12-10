@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-10
+
+### [AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)
+- **日付**: 2026-12-10
+- **ソース**: ITmedia AI+
+- **要約**:
+  1. Anthropic、OpenAI、Oktaらが策定したエージェント認可の標準「WAG」を、Anthropicがサポートすると発表した。
+  2. 各エージェントに専用のクレデンシャルを割り当て、OAuthで権限を絞ったアクセストークンを発行する仕組み。
+  3. 共有APIキーをやめてエージェント単位で追跡・最小権限・即時失効ができ、Datadog等のMCPサーバーが対応済み。
+
+---
+
+### [Theta：ニューラルネットの重みを直接学習した基盤モデル（Theta – A foundation model trained on neural network weights directly）](https://weightspacelabs.ai/theta/)
+- **日付**: 2026-12-08
+- **ソース**: Hacker News
+- **要約**:
+  1. Weight Space Labsが、Hugging Face上の5万個のモデルの重みで学習した3Bの基盤モデル「Theta」を公開した。
+  2. 重みを256個ずつトークン化し、Transformerオートエンコーダで潜在表現に圧縮して機能する重みへ復元する。
+  3. 潜在空間でCNNを学習すると重み直接より2.8倍少ないステップで済み、重みとコードはHFとGitHubで試せる。
+
+---
+
+### [話しながら考える全二重音声モデルのアンカー／プロデューサー構成（Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model）](https://huggingface.co/papers/2612.12517)
+- **日付**: 2026-12-08
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 話す「アンカー」と裏で推論する「プロデューサー」を1つの全二重音声モデルに持たせる手法の論文が公開された。
+  2. 話す役は自由に話せるが、推論が裏付けるまで結論や数値を口にしない「コミットメント方針」を導入した。
+  3. 方針だけで正答率が83.1%→97.6%、遅延増は0.34秒で、重み・コードがApache-2.0で公開され試せる。
+
+---
+
 ## 2026-12-09
 
 ### [Google検索に新画像生成モデル「Nano Banana 3」搭載（Create and edit images in Search with Nano Banana 3, our best image model yet.）](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
