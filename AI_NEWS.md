@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-11
+
+### [Google が音声認識モデル Gemini Transcribe 1 を公開（Accurate, robust transcription for real-world audio）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- **日付**: 2026-12-10
+- **ソース**: Hacker News
+- **要約**:
+  1. Google が音声認識モデル Gemini Transcribe 1（バッチ）と Live 1（ストリーミング）を Gemini API で公開した。
+  2. 最長8時間の音声、最大8話者の分離、1リクエスト1000語のカスタム語彙に対応し、非ストリーミング WER は2.2%。
+  3. 8kHz 電話音声のリアルタイム処理にも対応し、音声エージェントや議事録の書き起こしに API ですぐ試せる。
+
+---
+
+### [Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に](https://www.itmedia.co.jp/news/article/2612/11/2000003939/)
+- **日付**: 2026-12-11
+- **ソース**: ITmedia AI+
+- **要約**:
+  1. Anthropic が Claude Duet の研究プレビューを終え、待機リストを撤廃して日本を含む有料プランに提供した。
+  2. メール等の確認頻度を約3分の1減らし、1万5000超のコネクタ対応や Claude Code セッションの開始にも対応した。
+  3. 追加料金なしで Claude Code と同じ使用上限を消費するため、開発作業と並行した業務自動化を試しやすい。
+
+---
+
+### [画像・文字・音声をすべてコードで生成する Qwen-SVG（Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation）](https://github.com/QwenLM/Qwen-SVG)
+- **日付**: 2026-12-10（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Qwen が画像・動画・文字・音声を共通のコード表現で生成する Qwen-SVG のリポジトリと技術レポートを公開した。
+  2. 画像は SVG のパス、動画はアニメーション、音声は MDCT 系変換の係数を SVG 風の要素で表し JS で波形を合成する。
+  3. マルチモーダル生成を編集可能なコードとして扱う新しい方向性だが、README に重みやベンチマークの記載は無い。
+
+---
+
 ## 2026-12-10
 
 ### [AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html)
