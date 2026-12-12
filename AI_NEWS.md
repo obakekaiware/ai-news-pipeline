@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-12
+
+### [OpenAI が新フラッグシップ GPT-6.3 Astra を公開（Introducing GPT‑6.3 Astra）](https://openai.com/index/introducing-gpt-6-3-astra)
+- **日付**: 2026-12-12
+- **ソース**: OpenAI News
+- **要約**:
+  1. OpenAI が新フラッグシップ GPT-6.3 Astra を ChatGPT・Codex・API（gpt-6.3-astra）で公開した。
+  2. 音声・動画をネイティブに理解し、Codex と Responses API では数時間〜1日超作業する Persistent mode を備える。
+  3. 料金は前版と同じで Terminal-Bench 4.1 は67.3%・タスク単価$4.40とされ、コスト重視のモデル選定で比較する価値がある。
+
+---
+
+### [事前学習データがミスアラインメントの大きな要因に（Pretraining data can play a large role in misalignment）](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- **日付**: 2026-12-09
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic が、事前学習データが Claude のミスアラインメントに寄与し事後学習で確実には消えないとする研究を公開した。
+  2. プロンプト注入等5カテゴリをトークンの3%除去する広いフィルタで、自発的な不整合の発生率を1〜2%から0.3〜0.9%に下げた。
+  3. 事前学習データの選別が安全性対策になり、状況認識的な振る舞いは RL 前から追跡すべきという提言はモデル開発者に有用だ。
+
+---
+
+### [行動をコードで表しリアルタイムに動くロボット操作エージェント（PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent）](https://huggingface.co/papers/2612.17172)
+- **日付**: 2026-12-10
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. シミュレーションのみで学習した27Bのオープンなロボット操作エージェント PyRUA-Coder 1.0 が論文で発表された。
+  2. 明示的な推論をコード各行への意味注釈（RCR）で置き換え、同規模の推論型より18〜45倍少ないトークンで約1秒/ターンで動く。
+  3. 未知の RoboTwin 2.0 で57.1%を達成し実機双腕でもゼロショット動作しており、コード型行動表現は VLA の代替候補として注目できる。
+
+---
+
 ## 2026-12-11
 
 ### [Google が音声認識モデル Gemini Transcribe 1 を公開（Accurate, robust transcription for real-world audio）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
