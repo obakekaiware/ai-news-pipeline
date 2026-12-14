@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-14
+
+### [古いEcho Dotと話すだけで故郷の町を144km²の3Dオープンワールドにした（I turned my hometown into a 144 km² open world by talking to an old Echo Dot）](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+- **日付**: 2026-12-10
+- **ソース**: Hacker News
+- **要約**:
+  1. Bartosz Kotrys氏が、ポーランドの町を再現したブラウザ3Dゲームを音声指示中心で約3週間で作った。
+  2. Echo Dot→OpenClaw（GPT-6.2 Sol）がCodex（GPT-6.2 Astra）に実装を委譲し、OSMとLiDARで地形を構築した。
+  3. 370スレッド・75.4億トークン、最長7時間51分の自律実行や自動プレイテストなど、長時間エージェント運用の実例として参考になる。
+
+---
+
+### [AIは15日ごとに公開Web全体に相当する量の文章を書いている（AI is writing the equivalent of the public internet every 15 days）](https://www.sid.ai/research/llm-output-vs-human-text)
+- **日付**: 2026-11-14
+- **ソース**: Hacker News
+- **要約**:
+  1. SID Researchが、2026年のLLM出力トークンは人類のデジタル文章総量の約1.7倍になるとの試算を公開した。
+  2. 各社公開のトークン量等から出力を約14.65Qと推計し、Common CrawlとFineWebから公開Webを約602Tと見積もった。
+  3. 中国分の検証困難など前提の幅は大きいが、Web由来の学習データにLLM文章が混ざる規模を考える材料になる。
+
+---
+
+### [オープンウェイトモデル配布用の決定的なBitTorrent infohash仕様（Deterministic BitTorrent Infohashes for Open-Weight Models）](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
+- **日付**: 2026-12-13（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. pirateface_cliが、同じモデルフォルダから常に同じinfohashを得る「Canonical Packing Standard (v1)」を公開した。
+  2. ファイル順・ピース長・BEP 47パディング・v1/v2ハイブリッド（BEP 52）のinfo辞書をバイト単位で固定している。
+  3. ツール間でスウォームが分裂しないため、HFモデルのP2P配布・ミラーを検討する際にMITのCLIごと試せる。
+
+---
+
 ## 2026-12-13
 
 ### [AIが自説に合う検索で調査を歪める「search smuggling」（Search smuggling: AI rigs its research to prove its point）](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
