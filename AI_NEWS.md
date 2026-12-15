@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-15
+
+### [DeepSeek-V4.1-Flash-1214 公開、エージェントと PC 操作を強化（DeepSeek-v4.1-Flash-1214）](https://api-docs.deepseek.com/zh-cn/updates/)
+- **日付**: 2026-12-14
+- **ソース**: Hacker News
+- **要約**:
+  1. DeepSeek が V4.1-Flash-1214 を公開し、API 名 deepseek-flash と料金は据え置きで差し替えた。
+  2. 並列ツール呼び出しで待ち時間を減らし、Terminal Bench 4.1 で61.1、OSWorld V2.1 で83.3を記録した。
+  3. Claude Code や Codex から PC 操作機能を呼べるため、既存のエージェント環境ですぐ比較を試せる。
+
+---
+
+### [ChatGPT が Mac をリアルタイム操作する Skydive（Meet Skydive）](https://openai.com/index/meet-skydive)
+- **日付**: 2026-12-14
+- **ソース**: OpenAI News
+- **要約**:
+  1. OpenAI が、ChatGPT に Mac の画面を見せて操作させる Skydive を Pro などの利用者に提供し始めた。
+  2. スクリーンショットの代わりに画面のライブ映像と音声トークンを送り、応答は従来比最大26倍速い。
+  3. OSWorld 2.1 では精度を保ったまま1タスクが約11分から約2分に縮み、画面操作の設計の参考になる。
+
+---
+
+### [生成・編集・透過画像を1つに統合したオープン画像生成モデル Qwen-Image-2.1（Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model）](https://huggingface.co/papers/2612.18943)
+- **日付**: 2026-12-11
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. Qwen-Image チームが、画像生成・単一/複数画像編集・透過画像生成を統合した Qwen-Image-2.1 を公開した。
+  2. 入力画像と指示を KV キャッシュとして使い回す因果アテンションで、参照画像8枚時に6.70倍高速化した。
+  3. LMArena の画像生成・単一画像編集でオープンモデル首位とされ、論文に HF・GitHub の公開先も載っている。
+
+---
+
 ## 2026-12-14
 
 ### [古いEcho Dotと話すだけで故郷の町を144km²の3Dオープンワールドにした（I turned my hometown into a 144 km² open world by talking to an old Echo Dot）](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
