@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-16
+
+### [Google、選択肢の確率を1回で返す判定特化モデル Gemini Decision 2 を公開（Gemini Decision 2: A frontier decision model）](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+- **日付**: 2026-12-15
+- **ソース**: Google DeepMind Blog
+- **要約**:
+  1. Google が判定特化モデル Gemini Decision 2 を Gemini Decisions API で公開し、入力$0.10/1M・出力無料とした。
+  2. 文章を生成せず、テキスト・画像・音声・動画・PDF と質問から選択肢ごとの確率を1ステップで返し、最大256Kトークンに対応。
+  3. 遅延120〜170msで分類・ルーブリック採点・RAG再ランク・ツール選択に使え、判定処理を安く速く回せる。
+
+---
+
+### [Lyria 4、曲構成の計画・部分編集に対応し共同制作型の音楽生成へ（Lyria 4: Evolving music generation into co-production）](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+- **日付**: 2026-12-15
+- **ソース**: Google DeepMind Blog
+- **要約**:
+  1. Google DeepMind が音楽生成モデル Lyria 4 を発表し、Flow Music や Gemini API・AI Studio で提供を始めた。
+  2. 生成前にBPM・楽器・歌詞付きの曲構成を計画し、45秒〜5分の48kHz音声を生成、鼻歌やステム入力と部分編集に対応する。
+  3. Gemini API では楽器音源の入力のみ対応で、全出力に SynthID 透かしが入るため、アプリ組み込み時は制約を確認したい。
+
+---
+
+### [openpilot 1.0 公開、操舵と加減速を1つのエンドツーエンドモデルで制御（Introducing openpilot 1.0）](https://blog.comma.ai/openpilot1.0/)
+- **日付**: 2026-12-16（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. comma.ai が OSS 運転支援 openpilot 1.0 を公開し、26ブランド335車種に対応するとした。
+  2. 操舵・アクセル・ブレーキを1つの運転モデルが担い、1,000万分の人間の運転映像からエンドツーエンドで学習している。
+  3. 研究・データセット・コードが公開されており、エンドツーエンド運転を実データで学ぶ教材として追いやすい。
+
+---
+
 ## 2026-12-15
 
 ### [DeepSeek-V4.1-Flash-1214 公開、エージェントと PC 操作を強化（DeepSeek-v4.1-Flash-1214）](https://api-docs.deepseek.com/zh-cn/updates/)
