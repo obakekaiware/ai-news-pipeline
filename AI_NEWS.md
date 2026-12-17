@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-17
+
+### [Google、見て聞いて同時に話せる全二重音声モデル Gemini Live Duplex 1 を公開（Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1）](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+- **日付**: 2026-12-16
+- **ソース**: Google DeepMind Blog
+- **要約**:
+  1. Google がリアルタイム音声・映像対話モデル Gemini Live 1 と全二重の Gemini Live Duplex 1 を発表した。
+  2. Duplex 1 は入力音声・映像と自身の発話を1つのストリームで扱い、Full-Duplex-Bench v1.5 で平均88.4%の首位。
+  3. Live Interactions API（WebRTC/WebSocket）と Gemini API で今日から試せ、相槌や割り込みのある音声エージェントを作れる。
+
+---
+
+### [Meta の最小・低価格マルチモーダルモデル Muse Ember 1.1（Muse Ember 1.1）](https://dev.meta.ai/models/muse-ember)
+- **日付**: 2026-12-17（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Meta がエージェント用途向けの最小・最安マルチモーダルモデル Muse Ember 1.1 を公開した。
+  2. テキスト・画像・音声・動画に対応し1Mコンテキスト、Terminal-Bench 4.1-AA で54.0と1.0の41.9から向上した。
+  3. 入力$0.07・出力$0.35/100万トークンで、サブエージェントやツール呼び出しなど大量処理の候補になる。
+
+---
+
+### [潜在予測だけで既存 ViT を 360° パノラマに適応させる 360°-JEPA（360°-JEPA: Latent Prediction Is All You Need）](https://huggingface.co/papers/2612.22573)
+- **日付**: 2026-12-14
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 構造を変えない事前学習済み視覚エンコーダを、ラベル無し360°パノラマに適応させる手法の論文が公開された。
+  2. 物理的に対応する光線上で教師モデルの表現を予測し、射影による特徴のずれを抑えて回転時の性能を改善する。
+  3. 8.5万枚1パスで約1.5 GPU時間、推論コストは不変なので、手持ちの DINOv3 等を安くパノラマ対応できる。
+
+---
+
 ## 2026-12-16
 
 ### [Google、選択肢の確率を1回で返す判定特化モデル Gemini Decision 2 を公開（Gemini Decision 2: A frontier decision model）](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
