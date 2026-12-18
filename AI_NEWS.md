@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-18
+
+### [Mistral 5 の Nano と Flash をプレビュー公開（Mistral 5. Nano and Flash）](https://mistral.ai/news/mistral-5/)
+- **日付**: 2026-12-17
+- **ソース**: Hacker News
+- **要約**:
+  1. Mistral がオープンウェイト MoE の Mistral 5 Nano と Flash をプレビュー公開した。
+  2. Nano は総95B/アクティブ7B、Flash は総422B/アクティブ24B で、Nano は単一の Hopper GPU で動く。
+  3. API は Nano が入力100万トークン0.105ドルと安価で、エージェント用途の自前ホスト候補として試す価値がある。
+
+---
+
+### [Claude エージェント群が生物学の未検証仮説を数百件公開（Introducing Claude Conjectures）](https://www.anthropic.com/conjectures)
+- **日付**: 2026-12-17
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic が、Claude エージェント群が公開ゲノム等から見つけた数百件の仮説カタログを公開した。
+  2. 数千のエージェントが候補を出し、別エージェントが新規性検証・再現・重要度評価を行う多段パイプラインを採った。
+  3. エージェント同士の批評・検証で大量の候補を絞る設計は、科学以外の探索型タスクにも応用を検討できる。
+
+---
+
+### [Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応](https://www.itmedia.co.jp/news/article/2612/17/2000004107/)
+- **日付**: 2026-12-17
+- **ソース**: ITmedia AI+
+- **要約**:
+  1. Meta が動画生成「Muse Video 2」と画像生成「Muse Image 2」を公開し、Meta Model API でも提供した。
+  2. Video 2 は4〜30秒・720pの音声付き動画を生成し、人物の外見や照明の一貫性を保ったまま続きを作れる。
+  3. API 料金は動画1秒0.08ドル・画像1枚0.01ドルで、画像から動画を作る制作パイプラインを手軽に試せる。
+
+---
+
 ## 2026-12-17
 
 ### [Google、見て聞いて同時に話せる全二重音声モデル Gemini Live Duplex 1 を公開（Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1）](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
