@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-19
+
+### [Google が高速・低コストの新モデル Gemini Helium を公開（Introducing Gemini Helium）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- **日付**: 2026-12-18
+- **ソース**: Hacker News
+- **要約**:
+  1. Google DeepMind が大量処理・並列サブエージェント向けの高速モデル Gemini Helium を発表した。
+  2. 既定の思考設定で Hydrogen と同等の知能スコアを出力トークン40%超減で達成し、GraphWalks は58.5%→86.8%。
+  3. Gemini API・AI Studio で即日使え（入力$1.50/出力$7.50 per 1M）、コスト重視のエージェント用途に試す価値がある。
+
+---
+
+### [OpenAI が映像対応の全二重音声モデル GPT-Live-1.2 を公開（Introducing GPT-Live-1.2 with full-duplex video）](https://openai.com/index/introducing-gpt-live-1-2)
+- **日付**: 2026-12-18
+- **ソース**: OpenAI News
+- **要約**:
+  1. OpenAI がライブ映像に対応した全二重音声モデル GPT-Live-1.2 を ChatGPT と API で公開した。
+  2. GPT-Live-1 の全二重音声構造を映像に拡張し、聞き話しながらカメラや共有画面の映像を連続処理する。
+  3. API には応答の速さを調整する speech_eagerness も追加され、映像を見る音声エージェントをすぐ試せる。
+
+---
+
+### [Anthropic が実行バイト列まで検証する依存型言語 Rattle を研究公開（Anthropic's Rattle Language）](https://github.com/anthropics/rattle)
+- **日付**: 2026-12-19（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic が Rust 風の依存型言語 Rattle を、証明支援系 AnTT と x86 形式モデル付きで Apache-2.0 公開した。
+  2. 関数契約を MIR 上の証明義務として検証し、検証済み zlib は libdeflate の約1.5倍速という予備結果を示す。
+  3. AI 向け skills を同梱し LLM が書くコードの形式検証を試せるが、未監査・保守なしで本番利用は不可とされる。
+
+---
+
 ## 2026-12-18
 
 ### [Mistral 5 の Nano と Flash をプレビュー公開（Mistral 5. Nano and Flash）](https://mistral.ai/news/mistral-5/)
