@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-20
+
+### [Anthropic、Claude による LLM 研究への安全対策を拡大（Expanding our safeguards on AI research）](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- **日付**: 2026-12-18
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic が、次期 Opus から Claude での LLM 事前学習に関する研究をブロックすると発表した。
+  2. 対象はデータ・トークナイザ・構造・最適化・スケーリングで、Fable 5.2 から学習面でも能力を抑えている。
+  3. LLM 研究では無関係な作業も止まり得て、アプリは旧モデルへ自動で切り替わり、API は切替を任意で選べる。
+
+---
+
+### [Google、3D頭部モデルと単眼推定のOSS「GNM」を公開（google/GNM）](https://github.com/google/GNM)
+- **日付**: 不明
+- **ソース**: GitHub Trending
+- **要約**:
+  1. Google が3D人体パラメトリックモデル群 GNM を Apache-2.0 で公開し、12/17 に GNM Prediction を追加した。
+  2. GNM Head は個人差・表情・頭部姿勢を分けて制御でき、眼球・歯・舌の内部構造も含む。
+  3. NumPy/JAX/PyTorch/TF に対応し、画像・動画から3D頭部メッシュを得る用途に商用でも使える。
+
+---
+
+### [MetaのMuse Glimmer 1.5をRTX PRO 6000で動かしてみた](https://zenn.dev/neoai/articles/0f11b8e0eadbb5)
+- **日付**: 2026-12-20
+- **ソース**: Zenn LLM
+- **要約**:
+  1. neoAI が Meta の Muse Glimmer 1.5 を RTX PRO 6000 1枚と vLLM で動かし、他2モデルと日本語で比較した。
+  2. 日本語の図表読み取りで Glimmer は6回すべて正解したが、PptxGenJS でのグラフ生成は 0/3 だった。
+  3. BF16 のまま GPU 1枚に載り約14.6 tok/s で動き、スライドはテンプレートに数値を渡す使い方が勧められている。
+
+---
+
 ## 2026-12-19
 
 ### [Google が高速・低コストの新モデル Gemini Helium を公開（Introducing Gemini Helium）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
