@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-21
+
+### [モデルを固定したままエージェントのハーネスを自動改善する OSS（google-research/harness2）](https://github.com/google-research/harness2)
+- **日付**: 不明
+- **ソース**: GitHub Trending
+- **要約**:
+  1. Google Research が、エージェントのハーネスを再帰的に改善する枠組み Harness² を Apache-2.0 で公開した。
+  2. プロンプトやツール説明、メモリ等の編集案を提案・検証・合成し、WorkBuddy-Bench で最大11.5ポイント改善した。
+  3. モデルの認証情報なしで動くデモがあり、重みを変えずにエージェントを改善する手法を手元で試せる。
+
+---
+
+### [ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）](https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1)
+- **日付**: 2026-12-19
+- **ソース**: Zenn トレンド
+- **要約**:
+  1. エクサウィザーズのエンジニアが、Claude Code と協働ロボット UR5e で車載コネクタの差し込みに成功した。
+  2. 力覚で自律停止する18個の動作関数を用意し、Claude Code が力のグラフと写真から次の動作選択とコード修正を担う。
+  3. 即応制御は関数側、判断は LLM 側という分担は参考になるが、1手の判断に4〜19秒かかり、効果はまだ仮説段階とされる。
+
+---
+
+### [他人の Gemini チャットのタイトルが認証なしで受信できた脆弱性（I got a live feed of everyone's Gemini chat titles）](https://paul.koeck.dev/writeups/gemini-chat-titles)
+- **日付**: 2026-12-19
+- **ソース**: Hacker News
+- **要約**:
+  1. セキュリティ研究者が、他人の Gemini チャットのタイトル等を未認証で受信できた脆弱性を公表した（修正済み）。
+  2. 通知オブジェクトの所有者が公開設定で、ユーザーIDの絞り込みを外した購読がログインなしで受理されていた。
+  3. チャットの更新をリアルタイム配信するなら、本文の閲覧権限だけでなく、変更通知を誰が受け取れるかの検証も必要になる。
+
+---
+
 ## 2026-12-20
 
 ### [Anthropic、Claude による LLM 研究への安全対策を拡大（Expanding our safeguards on AI research）](https://www.anthropic.com/news/expanding-safeguards-ai-research)
