@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-22
+
+### [Anthropic が Claude Opus 5.6 と Sonnet 5.6 を発表（Opus 5.6 and Sonnet 5.6）](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- **日付**: 2026-12-21
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic が Claude Opus 5.6 と Sonnet 5.6 を公開し、価格は前世代と同じに据え置いた。
+  2. FrontierCode 2.0 で Opus 5.6 は 57.6%（Opus 5.5 は 47.3%）、視覚・空間認識も向上した。
+  3. Medium 設定でも前世代を大きく上回り低コストなので、コーディング用途での切り替えを試す価値がある。
+
+---
+
+### [OpenAI が新モデル GPT-Ada を先行提供する Voyager を開始（Introducing OpenAI Voyager）](https://openai.com/index/voyager)
+- **日付**: 2026-12-21
+- **ソース**: OpenAI News
+- **要約**:
+  1. OpenAI が最先端の能力を企業・研究機関に先行提供する Voyager を始め、第1弾は GPT-Ada。
+  2. RISC-V コア設計で GPT-6.3 Astra（2.1倍）を上回る参照比5.0倍のスループットを達成したとする。
+  3. 利用は少数の提携先に用途ごとに許可される形で、一般提供の時期は示されていない。
+
+---
+
+### [3D形状を固定して動きだけ生成する長尺4D生成 ActionMeshV2（ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation）](https://huggingface.co/papers/2612.29558)
+- **日付**: 2026-12-17
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. 動画に合わせて既存の3Dアセットを動かす ActionMeshV2 が発表され、コードと動画も公開された。
+  2. 3D潜在を固定の形状と1フレーム128個の変形ノードに分解し、拡散モデルでノードの動きだけを生成する。
+  3. 前版比11倍高速で長尺でも形状が崩れず、メッシュと3DGSの両方に使えるため3Dアニメ制作で試せる。
+
+---
+
 ## 2026-12-21
 
 ### [モデルを固定したままエージェントのハーネスを自動改善する OSS（google-research/harness2）](https://github.com/google-research/harness2)
