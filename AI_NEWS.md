@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-23
+
+### [Kimi 初の高速・低価格モデル K3.2 Flash 公開（Kimi K3.2 Flash）](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- **日付**: 2026-12-22（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Moonshot が初の Flash モデル K3.2 Flash を Kimi Code や Kimi アプリ等で公開した。
+  2. 1M コンテキストで画像・動画入力に対応し、API は入力$0.30/出力$1.20（100万トークンあたり）。
+  3. 重みは数週間内に公開予定で、安価な長文・マルチモーダル用途の選択肢として API 提供開始を待つ価値がある。
+
+---
+
+### [Kokoro TTS を0.7MBに蒸留、CPU1スレッドで1,000倍超の速度（Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS）](https://mesmer.tools/free-tools/tts-generator)
+- **日付**: 2026-12-22（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Kokoro-82M の音声を蒸留した 0.74MB の TTS「Heart v4」がブラウザで動くツールとして公開された。
+  2. パラメータ0.68M・量子化や GAN 学習デコーダで、i7 の1スレッドで1326倍速、UTMOS は4.42（元4.52）。
+  3. Apache-2.0 で重みが Hugging Face にあり、サーバーや GPU 無しで動く軽量な英語 TTS として試しやすい。
+
+---
+
+### [Claude Opus 5.6、セルフサーブ API では既定でデータ保持（Claude Opus 5.6 requires data retention by default）](https://claude.com/changelog/claude-opus-5-6-data-retention)
+- **日付**: 2026-12-21
+- **ソース**: Hacker News
+- **要約**:
+  1. Anthropic は Opus 5.6 をセルフサーブの Claude Platform ではデータを30日保存する条件で提供すると告知した。
+  2. 複数セッションにまたがる攻撃の検知が目的で、ZDR は企業向けのみ、自前で暗号化保存する EFS も案内している。
+  3. Free/Pro/Max 等の個人プランは変更なしだが、API で機密データを扱う場合は契約形態の確認が必要になる。
+
+---
+
 ## 2026-12-22
 
 ### [Anthropic が Claude Opus 5.6 と Sonnet 5.6 を発表（Opus 5.6 and Sonnet 5.6）](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
