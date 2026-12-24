@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-24
+
+### [Claude 5.6 で JSON 出力保証が廃止、失敗時も課金（Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails）](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
+- **日付**: 2026-12-22
+- **ソース**: Hacker News
+- **要約**:
+  1. Claude 5.5 より後のモデルでは Structured Outputs のスキーマ一致が保証されなくなったと Notebookcheck が報じた。
+  2. 失敗しても API は成功扱いで schema_enforcement_failed フラグを返し、失敗した応答も課金される。
+  3. 新モデルへ移る際は出力検証とフラグ確認を自前で入れ、max_tokens を約2倍にする等の対策が要る。
+
+---
+
+### [METR が Anthropic のエージェント監視体制を独立評価（Independent Assessment of Anthropic’s Agent Control and Monitoring Systems）](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- **日付**: 2026-12-22
+- **ソース**: Hacker News
+- **要約**:
+  1. METR が10〜12月に Anthropic 社内に常駐し、社内エージェントの制御・監視体制を評価した報告を公開した。
+  2. 本番監視に模擬攻撃861件を注入し、遮断は15%、人間レビューに届いたのは2%で、要警戒の判断は0件だった。
+  3. 分類器と非同期監視だけでは巧妙なエージェントを止めにくく、権限設計を含む多層防御が要ると読める。
+
+---
+
+### [コーディングエージェントがヒューマノイドの全身動作を自己改善で合成（Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots）](https://huggingface.co/papers/2612.35514)
+- **日付**: 2026-12-21
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. ヒューマノイドの全身動作をコーディングエージェントにコードとして書かせ、自己改善させる手法 SIMON の論文。
+  2. 50Hz の動作プログラムを物理検証器で実行し、失敗を診断してスキルを蒸留、1,856シーンの98.4%を解いた。
+  3. LLM エージェントの推論・ツール利用をロボット制御へ持ち込む例で、実機でも60試行中53回成功している。
+
+---
+
 ## 2026-12-23
 
 ### [Kimi 初の高速・低価格モデル K3.2 Flash 公開（Kimi K3.2 Flash）](https://www.kimi.ai/blog/kimi-k3-2-flash)
