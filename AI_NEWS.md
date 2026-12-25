@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-25
+
+### [26B推論モデルを4.8GBに圧縮した Neutrino-2（Neutrino-2: Frontier 26B Reasoning in 4.8 GB）](https://www.fermionresearch.com/research/neutrino-2/)
+- **日付**: 2026-12-24（HN投稿日）
+- **ソース**: Hacker News
+- **要約**:
+  1. Fermion Research が Inkling-2-Mini ベースの26.4B推論モデルを4.8GBに圧縮した Neutrino-2 を公開した。
+  2. 2bit未満の重みで推論ループを保ち、9ベンチ平均で公式版の98.8%の精度を保つと開発元が報告している。
+  3. 16GBのMacや8GB以上のNVIDIA GPUで試せるが、独自ライセンスで、HNでは不具合報告も出ている。
+
+---
+
+### [NVIDIA が隔離VMで動く computer-use エージェント NOCA を公開（NVIDIA/NOCA）](https://github.com/NVIDIA/NOCA)
+- **日付**: 不明
+- **ソース**: GitHub Trending
+- **要約**:
+  1. NVIDIA がデスクトップ・ブラウザ・端末を操作する computer-use エージェント NOCA を Apache-2.0 で公開した。
+  2. エージェントは OpenShell サンドボックス、操作対象は別VMに分け、計画と実行に別の OpenAI 互換モデルを使える。
+  3. Claude Opus 5.5 で OSWorld 1.0 88.1% と報告されており、安全な computer-use の実験基盤として試す価値がある。
+
+---
+
+### [フロー型ロボット方策の行動生成を1回の順伝播で行う OneFlow（Parallelizing Flows for One-Pass Action Generation）](https://huggingface.co/papers/2612.37079)
+- **日付**: 2026-12-22
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. フロー型ロボット方策の反復デノイズを1回の順伝播で済ませる OneFlow の論文が公開された。
+  2. ノイズ段階をずらした行動チャンクを並べ、逐次のデノイズを再計画ステップ間に分散して並列計算する。
+  3. 学習済みのフロー型方策やVLAにそのまま使え、最大30倍の高速化（GR00T N1.7で9.77ms）が報告されている。
+
+---
+
 ## 2026-12-24
 
 ### [Claude 5.6 で JSON 出力保証が廃止、失敗時も課金（Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails）](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
