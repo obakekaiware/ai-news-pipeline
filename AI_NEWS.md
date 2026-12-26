@@ -2,6 +2,38 @@
 
 AIエンジニア目線で選んだ毎日のAIニュース（新しい順）
 
+## 2026-12-26
+
+### [AIエージェントは自分のハーネスを改善できるか？ベンチマーク RSIBench（RSIBench: Can AI Agents Improve Their Own Harnesses?）](https://huggingface.co/papers/2612.41450)
+- **日付**: 2026-12-24
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. エージェントが重みを固定したまま自身のハーネスを改修できるかを測るベンチマーク RSIBench が公開された。
+  2. 7モデル・4領域100タスクで、訓練タスクで改善した改修だけ残し、未見タスクでの向上幅「RSI lift」を測る。
+  3. Claude Opus 5 は+8.33pt だが GPT-5.5 は+0.55pt で、ハーネス自動改善の効果はモデル依存と分かる。
+
+---
+
+### [統制比較で World Action Model が VLA に大半のタスクで勝利（WAM Beats VLA on Most Tasks in a Controlled Comparison）](https://huggingface.co/papers/2612.41454)
+- **日付**: 2026-12-24
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. Qwen3-VL-8B 系の VLA と Wan2.2 系の WAM を同条件で比べ、WAM が114タスク中62勝した研究が公開された。
+  2. 同一の行動エキスパートとデータで揃え、WAM の優位は主に動画教師信号によるもので、外すと全設定で劣ると示した。
+  3. 外乱下や実機で差が広がるため、ロボット方策の基盤に動画生成モデルを使う選択肢を検討する根拠になる。
+
+---
+
+### [動画コーデックを直接使い最大30fpsで映像を理解する LLaVA-OneVision-2.5（LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence）](https://huggingface.co/papers/2612.38897)
+- **日付**: 2026-12-23
+- **ソース**: Hugging Face Daily Papers
+- **要約**:
+  1. オフラインとストリーミング動画を同じ重みで扱う 4B・9B のマルチモーダルモデル LLaVA-OneVision-2.5 が公開された。
+  2. 符号化コストでトークンを選ぶ Adaptive Peak-Canvas と、応答中も知覚を続ける fork-and-commit 推論を導入した。
+  3. コード・データ・重みが公開され、視覚トークンを最大24倍減らせるため、動画エージェントの試作に使いやすい。
+
+---
+
 ## 2026-12-25
 
 ### [26B推論モデルを4.8GBに圧縮した Neutrino-2（Neutrino-2: Frontier 26B Reasoning in 4.8 GB）](https://www.fermionresearch.com/research/neutrino-2/)
